@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Models Checking Models - Concept Blocks</title>
+<title>Concepts of AI Prompting</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <style>
@@ -63,7 +63,7 @@ header p{
     background:var(--green-light);
 }
 
-/* FLOW ARROWS */
+/* FLOW */
 .flow{
     text-align:center;
     font-size:22px;
@@ -131,62 +131,56 @@ footer{
 <body>
 
 <header>
-<h1>Models Checking Models</h1>
-<p>AI Evaluation • Verification Loops • Guardrails • Multi-Model Systems</p>
+<h1>Concepts of AI Prompting</h1>
+<p>AI Systems • Reasoning Layers • Evaluation Pipelines • Safety Architectures</p>
 </header>
 
 <div class="container">
 
-<!-- BLOCK 1 -->
 <div class="block" onclick="openPopup('p1')">
-<span class="tag">Core Concept</span>
-<h2>Input Model Output Generation</h2>
-<p>Primary LLM produces initial response</p>
+<span class="tag">Core Layer</span>
+<h2>Input Prompt → Model Response</h2>
+<p>Base LLM generates initial output using context window</p>
 </div>
 
 <div class="flow">⬇</div>
 
-<!-- BLOCK 2 -->
 <div class="block" onclick="openPopup('p2')">
-<span class="tag">Verification Layer</span>
-<h2>Model-as-Judge Evaluation</h2>
-<p>Second model checks correctness & reasoning</p>
+<span class="tag">Evaluation</span>
+<h2>Model-as-Judge System</h2>
+<p>Second model evaluates reasoning quality and correctness</p>
 </div>
 
 <div class="flow">⬇</div>
 
-<!-- BLOCK 3 -->
 <div class="block" onclick="openPopup('p3')">
-<span class="tag">Safety Layer</span>
-<h2>Hallucination Detection</h2>
-<p>Fact-checking + retrieval validation (RAG)</p>
+<span class="tag">Verification</span>
+<h2>Hallucination Detection (RAG Check)</h2>
+<p>Cross-check outputs using retrieval systems</p>
 </div>
 
 <div class="flow">⬇</div>
 
-<!-- BLOCK 4 -->
 <div class="block" onclick="openPopup('p4')">
-<span class="tag">Decision Layer</span>
-<h2>Confidence Scoring System</h2>
-<p>Evaluates reliability of generated output</p>
+<span class="tag">Reliability</span>
+<h2>Confidence Scoring Layer</h2>
+<p>Estimates uncertainty and reliability of response</p>
 </div>
 
 <div class="flow">⬇</div>
 
-<!-- BLOCK 5 -->
 <div class="block" onclick="openPopup('p5')">
-<span class="tag">Routing Layer</span>
+<span class="tag">Consensus</span>
 <h2>Multi-Model Verification</h2>
-<p>Multiple models compare answers for consensus</p>
+<p>Multiple models compare outputs for agreement</p>
 </div>
 
 <div class="flow">⬇</div>
 
-<!-- BLOCK 6 -->
 <div class="block" onclick="openPopup('p6')">
-<span class="tag">Governance Layer</span>
-<h2>Guardrails & Policy Filters</h2>
-<p>Ensures safe, aligned, compliant outputs</p>
+<span class="tag">Safety</span>
+<h2>Guardrails & Alignment Layer</h2>
+<p>Ensures safe, policy-compliant AI outputs</p>
 </div>
 
 </div>
@@ -200,7 +194,7 @@ footer{
 </div>
 
 <footer>
-Modern AI systems are no longer single models — they are layered verification architectures.
+AI prompting is not just writing prompts — it is designing layered reasoning systems.
 </footer>
 
 <script>
@@ -210,62 +204,62 @@ function openPopup(id){
 const data={
 
 p1:`
-<b>Base Model Generation Layer</b><br><br>
+<b>Base Prompt Processing</b><br><br>
 <ul>
-<li>User prompt enters system</li>
-<li>Primary LLM generates initial response</li>
-<li>Uses pretrained weights + context window</li>
-<li>Output may still contain uncertainty</li>
+<li>User input enters LLM context window</li>
+<li>Tokenization converts text into embeddings</li>
+<li>Model predicts next-token probabilities</li>
+<li>Generates structured or free-form output</li>
 </ul>
 `,
 
 p2:`
-<b>Model-as-Judge System</b><br><br>
+<b>Model-as-Judge Evaluation</b><br><br>
 <ul>
-<li>Second model evaluates first model output</li>
-<li>Checks reasoning correctness</li>
-<li>Used in RLHF / RLAIF pipelines</li>
-<li>Scores quality, relevance, and logic</li>
+<li>Secondary model evaluates primary output</li>
+<li>Checks reasoning, logic, and alignment</li>
+<li>Used in RLHF and automated evaluation pipelines</li>
+<li>Improves output quality through feedback loops</li>
 </ul>
 `,
 
 p3:`
-<b>Hallucination Detection Layer</b><br><br>
+<b>Hallucination Detection (RAG Layer)</b><br><br>
 <ul>
-<li>Detects false or unsupported claims</li>
-<li>Uses retrieval-augmented verification (RAG)</li>
+<li>Retrieval-Augmented Generation validation</li>
 <li>Cross-checks external knowledge sources</li>
-<li>Reduces fabricated outputs</li>
+<li>Detects unsupported or fabricated claims</li>
+<li>Reduces factual errors in outputs</li>
 </ul>
 `,
 
 p4:`
 <b>Confidence Scoring System</b><br><br>
 <ul>
-<li>Model estimates probability of correctness</li>
+<li>Model estimates certainty of response</li>
 <li>Low confidence triggers fallback models</li>
-<li>Used in routing decisions</li>
-<li>Improves reliability of final output</li>
+<li>Used in routing and decision systems</li>
+<li>Improves reliability in production AI</li>
 </ul>
 `,
 
 p5:`
-<b>Multi-Model Consensus Layer</b><br><br>
+<b>Multi-Model Consensus</b><br><br>
 <ul>
-<li>Same prompt sent to multiple models</li>
-<li>Outputs compared for agreement</li>
-<li>Consensus result selected</li>
-<li>Reduces single-model bias & error</li>
+<li>Multiple models respond to same prompt</li>
+<li>Outputs compared for consistency</li>
+<li>Majority or weighted consensus selected</li>
+<li>Reduces bias and hallucination risk</li>
 </ul>
 `,
 
 p6:`
-<b>Guardrails & Alignment Layer</b><br><br>
+<b>Guardrails & Alignment</b><br><br>
 <ul>
-<li>Policy-based filtering before response</li>
-<li>Blocks unsafe or non-compliant content</li>
-<li>Ensures enterprise-level safety</li>
-<li>Critical for production AI systems</li>
+<li>Policy filters enforce safe outputs</li>
+<li>Blocks harmful or non-compliant content</li>
+<li>Ensures enterprise-grade reliability</li>
+<li>Critical for real-world AI deployment</li>
 </ul>
 `
 
